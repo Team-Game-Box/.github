@@ -4,7 +4,7 @@
 
 A platform for party and team games. Your game gets rooms with join codes, players, shared state, messages, storage and leaderboards, without a backend of its own.
 
-**[tgb.kovalev.app](https://tgb.kovalev.app)** · [Docs](https://tgb.kovalev.app/docs/sdk/) · [Документация на русском](https://tgb.kovalev.app/ru/docs/sdk/)
+**[tgb.kovalev.app](https://tgb.kovalev.app)** · [Guide](https://team-game-box.github.io/) · [Docs](https://tgb.kovalev.app/docs/sdk/) · [Документация на русском](https://tgb.kovalev.app/ru/docs/sdk/)
 
 ## Make a game
 
